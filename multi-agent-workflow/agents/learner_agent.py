@@ -253,7 +253,7 @@ def _extract_text_from_message(message) -> str:
 class LearnerAgent:
     """Agent that provides exam-ready structured learning material with web enrichment."""
 
-    def __init__(self, model_name: str = "gemini-2.0-flash", temperature: float = 0.7) -> None:
+    def __init__(self, model_name: str = "gemini-2.5-flash", temperature: float = 0.7) -> None:
         api_key = os.getenv("GOOGLE_API_KEY")
         if not api_key:
             raise ValueError("GOOGLE_API_KEY not set in environment.")
